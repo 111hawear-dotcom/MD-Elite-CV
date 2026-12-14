@@ -1,0 +1,6 @@
+{
+  "name": "MD Elite CV",
+  "description": "AI-powered CV and Resume Builder by Mohammed Dawood Ali supporting Kurdish Sorani, English, and Arabic with 30+ luxury templates, ATS optimization, and PDF/DOCX export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
